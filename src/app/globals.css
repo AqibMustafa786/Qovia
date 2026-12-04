@@ -44,6 +44,12 @@ body {
   font-variant-numeric: lining-nums tabular-nums;
 }
 
+/* Zero-lag below-the-fold paint skipping */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 680px;
+}
+
 /* 2026 Liquid Glass Surfaces */
 .glass-card {
   background: linear-gradient(

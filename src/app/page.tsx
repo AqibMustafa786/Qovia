@@ -1,17 +1,36 @@
 import React from "react";
+import dynamic from "next/dynamic";
 import { ScrollProgressBar } from "@/components/MotionPrimitives";
 import { Navbar } from "@/components/Navbar";
 import { HeroSection } from "@/components/HeroSection";
 import { ExamMarquee } from "@/components/ExamMarquee";
 import { BentoFeatures } from "@/components/BentoFeatures";
-import { HowItWorks } from "@/components/HowItWorks";
-import { AppShowcase } from "@/components/AppShowcase";
-import { StatsBand } from "@/components/StatsBand";
-import { Testimonials } from "@/components/Testimonials";
-import { PricingSection } from "@/components/PricingSection";
-import { FaqSection } from "@/components/FaqSection";
-import { CtaFooter } from "@/components/CtaFooter";
-import { PwaManager } from "@/components/PwaManager";
+
+// Code-split below-the-fold sections for instant first paint & zero lag
+const HowItWorks = dynamic(() =>
+  import("@/components/HowItWorks").then((m) => m.HowItWorks)
+);
+const AppShowcase = dynamic(() =>
+  import("@/components/AppShowcase").then((m) => m.AppShowcase)
+);
+const StatsBand = dynamic(() =>
+  import("@/components/StatsBand").then((m) => m.StatsBand)
+);
+const Testimonials = dynamic(() =>
+  import("@/components/Testimonials").then((m) => m.Testimonials)
+);
+const PricingSection = dynamic(() =>
+  import("@/components/PricingSection").then((m) => m.PricingSection)
+);
+const FaqSection = dynamic(() =>
+  import("@/components/FaqSection").then((m) => m.FaqSection)
+);
+const CtaFooter = dynamic(() =>
+  import("@/components/CtaFooter").then((m) => m.CtaFooter)
+);
+const PwaManager = dynamic(() =>
+  import("@/components/PwaManager").then((m) => m.PwaManager)
+);
 
 export default function HomePage() {
   return (

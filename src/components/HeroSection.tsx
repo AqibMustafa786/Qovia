@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useRef, useState } from "react";
+import Image from "next/image";
 import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
 import {
   ArrowRight,
@@ -143,12 +144,20 @@ export function HeroSection() {
             >
               <div className="relative rounded-[26px] sm:rounded-[34px] overflow-hidden glass-card p-2 sm:p-2.5">
                 <div className="relative rounded-[20px] sm:rounded-[26px] overflow-hidden aspect-[16/10] bg-[#E7EEE2]">
-                  <motion.img
+                  <motion.div
                     style={{ y: bgY }}
-                    src="/images/hero-app-showcase.jpg"
-                    alt="QOVIA calm minimalist exam prep app showcase"
-                    className="absolute inset-x-0 -top-[10%] w-full h-[120%] object-cover object-center"
-                  />
+                    className="absolute inset-x-0 -top-[10%] w-full h-[120%]"
+                  >
+                    <Image
+                      src="/images/hero-app-showcase.jpg"
+                      alt="QOVIA calm minimalist exam prep app showcase"
+                      fill
+                      priority
+                      quality={82}
+                      sizes="(max-width: 1024px) 100vw, 58vw"
+                      className="object-cover object-center"
+                    />
+                  </motion.div>
                   {/* Subtle studio depth scrim */}
                   <div className="absolute inset-0 bg-gradient-to-t from-[#1B201C]/12 via-transparent to-transparent pointer-events-none" />
 

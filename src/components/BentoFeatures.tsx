@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import {
   BookOpenCheck,
@@ -46,7 +47,7 @@ export function BentoFeatures() {
   const secs = String(secondsLeft % 60).padStart(2, "0");
 
   return (
-    <section id="features" className="py-24 sm:py-32 relative">
+    <section id="features" className="py-24 sm:py-32 relative cv-auto">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="max-w-3xl">
@@ -95,11 +96,14 @@ export function BentoFeatures() {
                   </div>
 
                   <div className="sm:col-span-5">
-                    <div className="rounded-2xl overflow-hidden border border-[#E2E5E1] bg-[#F2F3F5] aspect-square">
-                      <img
+                    <div className="relative rounded-2xl overflow-hidden border border-[#E2E5E1] bg-[#F2F3F5] aspect-square">
+                      <Image
                         src="/images/feature-ai-brain.jpg"
                         alt="QOVIA Adaptive AI Learning Visualization"
-                        className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                        fill
+                        quality={80}
+                        sizes="(max-width: 640px) 100vw, 240px"
+                        className="object-cover hover:scale-105 transition-transform duration-700"
                       />
                     </div>
                   </div>
@@ -223,11 +227,14 @@ export function BentoFeatures() {
                 </p>
               </div>
 
-              <div className="mt-6 rounded-2xl overflow-hidden border border-[#E2E5E1] aspect-[4/3] bg-[#F2F3F5]">
-                <img
+              <div className="relative mt-6 rounded-2xl overflow-hidden border border-[#E2E5E1] aspect-[4/3] bg-[#F2F3F5]">
+                <Image
                   src="/images/feature-exam-arena.jpg"
                   alt="Timed Mock Exams and Analytics"
-                  className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                  fill
+                  quality={80}
+                  sizes="(max-width: 768px) 100vw, 420px"
+                  className="object-cover hover:scale-105 transition-transform duration-700"
                 />
               </div>
             </div>

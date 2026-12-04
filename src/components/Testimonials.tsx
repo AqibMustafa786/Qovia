@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { Star } from "lucide-react";
 import { DirectionalReveal, SplitHeadline } from "./MotionPrimitives";
 
@@ -57,7 +58,7 @@ const STORIES = [
 
 export function Testimonials() {
   return (
-    <section className="py-24 sm:py-32 bg-[#F2F3F5] relative overflow-hidden">
+    <section className="py-20 sm:py-32 bg-[#F2F3F5] relative overflow-hidden cv-auto">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto">
           <DirectionalReveal direction="top" distance={20}>
@@ -74,7 +75,30 @@ export function Testimonials() {
           />
         </div>
 
-        <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
+        {/* Widescreen Education Mastery Visual Banner */}
+        <DirectionalReveal direction="bottom" delay={0.12} distance={36} className="mt-12">
+          <div className="rounded-[26px] sm:rounded-[34px] glass-card p-2 sm:p-2.5">
+            <div className="relative rounded-[20px] sm:rounded-[26px] overflow-hidden aspect-[16/9] sm:aspect-[21/9] bg-[#E7EEE2]">
+              <Image
+                src="/images/edu-mastery-banner.jpg"
+                alt="QOVIA structured mastery analytics and exam textbooks"
+                fill
+                quality={80}
+                sizes="(max-width: 768px) 100vw, 1200px"
+                className="object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#1B201C]/20 via-transparent to-transparent pointer-events-none" />
+              <div className="absolute bottom-3 left-3 sm:bottom-5 sm:left-5">
+                <span className="inline-flex items-center gap-2 rounded-full glass-pill px-3.5 py-1.5 text-[12px] font-semibold text-[#1B201C]">
+                  <span className="w-2 h-2 rounded-full bg-[#6B7D5C]" />
+                  Structured Mastery · Built for Exam Excellence
+                </span>
+              </div>
+            </div>
+          </div>
+        </DirectionalReveal>
+
+        <div className="mt-8 sm:mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
           {STORIES.map((story, idx) => (
             <DirectionalReveal
               key={story.name}

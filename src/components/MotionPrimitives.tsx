@@ -45,20 +45,19 @@ export function DirectionalReveal({
         opacity: 0,
         x: offset.x,
         y: offset.y,
-        filter: "blur(6px)",
       }}
       whileInView={{
         opacity: 1,
         x: 0,
         y: 0,
-        filter: "blur(0px)",
       }}
-      viewport={{ once, amount: 0.16 }}
+      viewport={{ once, amount: 0.12 }}
       transition={{
-        duration,
+        duration: Math.min(duration, 0.58),
         delay,
         ease: PREMIUM_EASE,
       }}
+      style={{ willChange: "transform, opacity" }}
       className={className}
     >
       {children}

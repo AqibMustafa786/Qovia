@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { ArrowUpRight, Globe, Smartphone } from "lucide-react";
 import { QoviaLogo } from "./QoviaLogo";
 import {
@@ -11,17 +12,20 @@ import {
 
 export function CtaFooter() {
   return (
-    <footer className="pt-8 pb-12 bg-[#F2F3F5] overflow-hidden">
+    <footer className="pt-8 pb-12 bg-[#F2F3F5] overflow-hidden cv-auto">
       {/* High-Impact Rounded CTA Banner */}
       <section id="download" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <DirectionalReveal direction="bottom" distance={46}>
           <div className="relative rounded-[36px] sm:rounded-[44px] overflow-hidden bg-[#1B201C] text-white px-6 py-16 sm:px-14 sm:py-24 shadow-[0_32px_70px_-24px_rgba(27,32,28,0.45)]">
             {/* Custom Generated Abstract Architectural Backdrop */}
-            <img
+            <Image
               src="/images/cta-backdrop.jpg"
               alt=""
               aria-hidden="true"
-              className="absolute inset-0 w-full h-full object-cover opacity-55 mix-blend-luminosity scale-105"
+              fill
+              quality={72}
+              sizes="100vw"
+              className="object-cover opacity-55 mix-blend-luminosity scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-br from-[#1B201C]/88 via-[#1B201C]/72 to-[#6B7D5C]/65" />
 
