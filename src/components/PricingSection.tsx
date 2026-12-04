@@ -2,7 +2,7 @@
 
 import React from "react";
 import qoviaLive from "@/data/qovia-live.json";
-import { ArrowRight, Check, Clock, Sparkles } from "lucide-react";
+import { ArrowRight, Check, Clock } from "lucide-react";
 import {
   DirectionalReveal,
   MagneticButton,
@@ -122,7 +122,7 @@ export function PricingSection() {
                       }`}
                     >
                       {plan.featured ? (
-                        <Sparkles className="w-3 h-3" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-white" />
                       ) : (
                         <Clock className="w-3 h-3" />
                       )}

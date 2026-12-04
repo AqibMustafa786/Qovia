@@ -10,7 +10,6 @@ import {
   FileText,
   Flame,
   Home,
-  Sparkles,
   Target,
 } from "lucide-react";
 import { DirectionalReveal, PREMIUM_EASE, SplitHeadline } from "./MotionPrimitives";
@@ -148,8 +147,8 @@ export function AppShowcase() {
                 transition={{ duration: 0.4, ease: PREMIUM_EASE }}
                 className="rounded-[26px] sm:rounded-[28px] glass-card p-6 sm:p-9"
               >
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-[#6B7D5C]/12 text-[#6B7D5C] px-3 py-1 text-[12px] font-bold">
-                  <Sparkles className="w-3.5 h-3.5" />
+                <span className="inline-flex items-center gap-2 rounded-full bg-[#F2F3F5] border border-[#E2E5E1] text-[#1B201C] px-3 py-1 text-[11.5px] font-bold uppercase tracking-[0.08em]">
+                  <current.icon className="w-3.5 h-3.5 text-[#6B7D5C]" />
                   {current.label}
                 </span>
                 <h3 className="mt-4 text-2xl sm:text-3xl font-extrabold tracking-[-0.03em] text-[#1B201C]">

@@ -8,7 +8,6 @@ import {
   ArrowUpRight,
   Bookmark,
   CheckCircle2,
-  Sparkles,
   XCircle,
 } from "lucide-react";
 import {
@@ -176,8 +175,8 @@ export function HeroSection() {
                   {qoviaLive.stats.totalMcqs.toLocaleString()}+ Verified MCQs
                 </span>
               </div>
-              <div className="rounded-full bg-white/86 backdrop-blur-xl border border-white/60 text-[#1B201C] px-4 py-2 text-[12.5px] font-bold inline-flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-[#6B7D5C]" />
+              <div className="rounded-full bg-white/86 backdrop-blur-xl border border-white/60 text-[#1B201C] px-4 py-2 text-[12.5px] font-bold inline-flex items-center gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#6B7D5C]" />
                 40/30/20/10 Adaptive
               </div>
             </div>
