@@ -47,7 +47,7 @@ export function BentoFeatures() {
   const secs = String(secondsLeft % 60).padStart(2, "0");
 
   return (
-    <section id="features" className="py-20 sm:py-32 relative overflow-x-clip">
+    <section id="features" className="py-24 sm:py-36 relative overflow-x-clip">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="max-w-3xl">

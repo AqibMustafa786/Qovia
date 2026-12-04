@@ -12,11 +12,11 @@ import {
 
 export function CtaFooter() {
   return (
-    <footer className="pt-8 pb-12 bg-[#F2F3F5] overflow-hidden cv-auto">
+    <footer className="pt-16 sm:pt-24 pb-10 bg-[#F2F3F5] overflow-hidden">
       {/* High-Impact Rounded CTA Banner */}
       <section id="download" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <DirectionalReveal direction="bottom" distance={46}>
-          <div className="relative rounded-[36px] sm:rounded-[44px] overflow-hidden bg-[#1B201C] text-white px-6 py-16 sm:px-14 sm:py-24 shadow-[0_32px_70px_-24px_rgba(27,32,28,0.45)]">
+          <div className="relative rounded-[36px] sm:rounded-[44px] overflow-hidden bg-[#1B201C] text-white px-6 py-20 sm:px-14 sm:py-28 shadow-[0_32px_70px_-24px_rgba(27,32,28,0.45)]">
             {/* Custom Generated Abstract Architectural Backdrop */}
             <Image
               src="/images/cta-backdrop.jpg"
@@ -77,45 +77,58 @@ export function CtaFooter() {
         </DirectionalReveal>
       </section>
 
-      {/* Clean Multi-Column Footer */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-20">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-14 border-b border-[#E2E5E1]">
+      {/* Grand Multi-Column Architectural Footer */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-28 sm:mt-36">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-14 pb-20 sm:pb-24 border-b border-[#E2E5E1]">
           <DirectionalReveal direction="left" distance={28} className="md:col-span-5">
-            <QoviaLogo size={32} variant="sage" />
-            <p className="mt-4 text-[14.5px] text-[#6E7570] max-w-sm leading-relaxed">
-              Calm, adaptive AI exam preparation built for Pakistani students—from Class 9 board exams to MDCAT, ECAT, CSS, and federal commissions.
+            <QoviaLogo size={36} variant="sage" />
+            <p className="mt-5 text-[15.5px] text-[#6E7570] max-w-sm leading-relaxed">
+              Calm, adaptive exam preparation built for Pakistani students—from Matric &amp; Intermediate boards to MDCAT, ECAT, NUST NET, CSS, FPSC, SPSC, STS &amp; ECP.
             </p>
+            <div className="mt-7 flex flex-wrap items-center gap-2.5">
+              <span className="rounded-full bg-white border border-[#E2E5E1] px-3.5 py-1.5 text-[12px] font-semibold text-[#1B201C]">
+                Zero Ads
+              </span>
+              <span className="rounded-full bg-white border border-[#E2E5E1] px-3.5 py-1.5 text-[12px] font-semibold text-[#1B201C]">
+                Verified MCQs
+              </span>
+              <span className="rounded-full bg-white border border-[#E2E5E1] px-3.5 py-1.5 text-[12px] font-semibold text-[#6B7D5C]">
+                Early Access Free
+              </span>
+            </div>
           </DirectionalReveal>
 
           <DirectionalReveal direction="bottom" delay={0.08} distance={24} className="md:col-span-2">
-            <h4 className="text-[13px] font-bold uppercase tracking-[0.14em] text-[#1B201C]">
+            <h4 className="text-[12.5px] font-bold uppercase tracking-[0.16em] text-[#1B201C]">
               Platform
             </h4>
-            <ul className="mt-4 space-y-2.5 text-[14px] text-[#6E7570]">
+            <ul className="mt-5 space-y-3.5 text-[14.5px] text-[#6E7570]">
+              <li><a href="#exams" className="hover:text-[#1B201C] transition-colors">Explore Exams</a></li>
               <li><a href="#features" className="hover:text-[#1B201C] transition-colors">Features</a></li>
               <li><a href="#how-it-works" className="hover:text-[#1B201C] transition-colors">How it works</a></li>
               <li><a href="#showcase" className="hover:text-[#1B201C] transition-colors">App Preview</a></li>
-              <li><a href="#pricing" className="hover:text-[#1B201C] transition-colors">Pricing</a></li>
+              <li><a href="#pricing" className="hover:text-[#1B201C] transition-colors">Early Access</a></li>
             </ul>
           </DirectionalReveal>
 
           <DirectionalReveal direction="bottom" delay={0.14} distance={24} className="md:col-span-3">
-            <h4 className="text-[13px] font-bold uppercase tracking-[0.14em] text-[#1B201C]">
+            <h4 className="text-[12.5px] font-bold uppercase tracking-[0.16em] text-[#1B201C]">
               Exam Tracks
             </h4>
-            <ul className="mt-4 space-y-2.5 text-[14px] text-[#6E7570]">
+            <ul className="mt-5 space-y-3.5 text-[14.5px] text-[#6E7570]">
               <li>Matric &amp; Intermediate Boards</li>
               <li>MDCAT &amp; NUMS Medical</li>
               <li>ECAT, NUST NET &amp; FAST</li>
               <li>CSS, PMS, FPSC &amp; SPSC</li>
+              <li>STS, ECP &amp; Sindh Teaching</li>
             </ul>
           </DirectionalReveal>
 
           <DirectionalReveal direction="right" delay={0.18} distance={24} className="md:col-span-2">
-            <h4 className="text-[13px] font-bold uppercase tracking-[0.14em] text-[#1B201C]">
+            <h4 className="text-[12.5px] font-bold uppercase tracking-[0.16em] text-[#1B201C]">
               Official &amp; Legal
             </h4>
-            <ul className="mt-4 space-y-2.5 text-[14px] text-[#6E7570]">
+            <ul className="mt-5 space-y-3.5 text-[14.5px] text-[#6E7570]">
               <li><a href="/about" className="hover:text-[#1B201C] transition-colors">About QOVIA</a></li>
               <li><a href="/support" className="hover:text-[#1B201C] transition-colors">Help &amp; Support</a></li>
               <li><a href="/privacy-policy" className="hover:text-[#1B201C] transition-colors">Privacy Policy</a></li>
@@ -126,13 +139,23 @@ export function CtaFooter() {
           </DirectionalReveal>
         </div>
 
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[13px] text-[#6E7570]">
+        <div className="pt-10 pb-12 sm:pb-16 flex flex-col sm:flex-row items-center justify-between gap-4 text-[13.5px] text-[#6E7570]">
           <p>© {new Date().getFullYear()} QOVIA. Independent Educational Platform · Pakistan.</p>
           <p className="font-medium">
             <a href="mailto:support@qovia.pk" className="hover:text-[#1B201C] transition-colors">
               support@qovia.pk
             </a>
           </p>
+        </div>
+
+        {/* Oversized Editorial Footer Wordmark */}
+        <div
+          aria-hidden="true"
+          className="select-none pointer-events-none text-center overflow-hidden pt-2"
+        >
+          <span className="block text-[21vw] sm:text-[18vw] lg:text-[190px] font-black tracking-[-0.065em] leading-[0.82] text-[#6B7D5C]/[0.12]">
+            QOVIA
+          </span>
         </div>
       </div>
     </footer>

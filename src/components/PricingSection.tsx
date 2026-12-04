@@ -70,7 +70,7 @@ export function PricingSection() {
   return (
     <section
       id="pricing"
-      className="py-20 sm:py-32 bg-white border-y border-[#E2E5E1] relative overflow-x-clip"
+      className="py-24 sm:py-36 bg-white border-y border-[#E2E5E1] relative overflow-x-clip"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto">

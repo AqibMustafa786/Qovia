@@ -84,7 +84,7 @@ export function AppShowcase() {
   const current = TABS.find((t) => t.id === active) ?? TABS[0];
 
   return (
-    <section id="showcase" className="py-24 sm:py-32 bg-[#F2F3F5] bg-qovia-dots relative overflow-hidden">
+    <section id="showcase" className="py-24 sm:py-36 bg-[#F2F3F5] bg-qovia-dots relative overflow-x-clip">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Top Centered Heading */}
         <div className="text-center max-w-3xl mx-auto">

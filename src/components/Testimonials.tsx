@@ -66,7 +66,7 @@ const PILLARS = [
 
 export function Testimonials() {
   return (
-    <section className="py-20 sm:py-32 bg-[#F2F3F5] relative overflow-x-clip">
+    <section className="py-24 sm:py-36 bg-[#F2F3F5] relative overflow-x-clip">
       {/* Hidden SVG ClipPaths for Mirrored Sculptural Stage (Top-Right Concave + Bottom-Left 45° Chamfer) */}
       <svg width="0" height="0" className="absolute pointer-events-none" aria-hidden="true">
         <defs>
