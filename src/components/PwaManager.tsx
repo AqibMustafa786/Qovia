@@ -36,7 +36,11 @@ export function PwaManager() {
       setVisible(true);
     };
 
-    const ctaEl = document.getElementById("hero-cta-group");
+    const isDesktop = window.matchMedia("(min-width: 1024px)").matches;
+    const ctaEl =
+      document.getElementById(
+        isDesktop ? "hero-cta-group" : "hero-cta-group-mobile"
+      ) || document.getElementById("hero-cta-group");
     if (ctaEl && "IntersectionObserver" in window) {
       observer = new IntersectionObserver(
         (entries) => {
