@@ -63,3 +63,4 @@ Whenever you build a new screen, add a new feature, or have an idea for the webs
 
 - [x] **2026-12-04 (v0.9.5):** Initial QOVIA website built with Calm Sage Olive (`#6B7D5C`) & Off-White (`#F2F3F5`) palette, directional animations, live interactive MCQ preview, 5-screen App Showcase, and real v0.9.5 stats (`3,663+` MCQs, `27` exams, `51` writing lessons, `6` boards).
 - [x] **2026-12-04:** Connected `npm run sync` script (`scripts/sync-from-app.mjs`) and `src/data/qovia-live.json` for automatic app-to-website data syncing.
+- [x] **2026-12-04:** Added all 6 official app-linked routes (`/privacy-policy`, `/terms`, `/disclaimer`, `/delete-account`, `/support`, `/about`) matching `AppLinks` in `lib/core/app_links.dart` for Google Play & App Store compliance.

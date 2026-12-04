@@ -109,12 +109,15 @@ export function CtaFooter() {
 
           <DirectionalReveal direction="right" delay={0.18} distance={24} className="md:col-span-2">
             <h4 className="text-[13px] font-bold uppercase tracking-[0.14em] text-[#1B201C]">
-              Legal
+              Official &amp; Legal
             </h4>
             <ul className="mt-4 space-y-2.5 text-[14px] text-[#6E7570]">
-              <li><a href="#faq" className="hover:text-[#1B201C] transition-colors">Privacy Policy</a></li>
-              <li><a href="#faq" className="hover:text-[#1B201C] transition-colors">Terms &amp; Disclaimer</a></li>
-              <li><a href="#faq" className="hover:text-[#1B201C] transition-colors">Account Deletion</a></li>
+              <li><a href="/about" className="hover:text-[#1B201C] transition-colors">About QOVIA</a></li>
+              <li><a href="/support" className="hover:text-[#1B201C] transition-colors">Help &amp; Support</a></li>
+              <li><a href="/privacy-policy" className="hover:text-[#1B201C] transition-colors">Privacy Policy</a></li>
+              <li><a href="/terms" className="hover:text-[#1B201C] transition-colors">Terms of Service</a></li>
+              <li><a href="/disclaimer" className="hover:text-[#1B201C] transition-colors">Disclaimer</a></li>
+              <li><a href="/delete-account" className="hover:text-[#1B201C] transition-colors">Delete Account</a></li>
             </ul>
           </DirectionalReveal>
         </div>
