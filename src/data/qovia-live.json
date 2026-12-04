@@ -1,0 +1,50 @@
+{
+  "appVersion": "0.9.5",
+  "appPath": "D:\\QOVIA v0.9.5\\QOVIA",
+  "lastSyncedAt": "2026-12-04T06:15:00+05:00",
+  "stats": {
+    "totalMcqs": 3663,
+    "examCategories": 27,
+    "examTracks": 9,
+    "writingTopics": 10,
+    "writingLessons": 51,
+    "educationBoards": 6
+  },
+  "questionBanks": [
+    { "file": "one_paper_phase01.json", "title": "One-Paper Phase 1 (FPSC/PPSC/SPSC/STS/FIA)", "count": 1000 },
+    { "file": "engineering_master.json", "title": "Engineering Entry Test Master Bank (ECAT/NUST/FAST/GIKI)", "count": 808 },
+    { "file": "jst_science_sindh.json", "title": "Sindh JST Science Question Bank", "count": 436 },
+    { "file": "ecp_aec_bs17.json", "title": "ECP Assistant Election Commissioner (BS-17)", "count": 430 },
+    { "file": "mdcat_pmdc.json", "title": "PM&DC MDCAT Question Bank", "count": 419 },
+    { "file": "jest_sindh.json", "title": "Sindh JEST Question Bank", "count": 216 },
+    { "file": "pst_sindh.json", "title": "Sindh PST Question Bank", "count": 199 },
+    { "file": "one_paper_phase02.json", "title": "One-Paper Phase 2", "count": 143 },
+    { "file": "chemistry_class10_stb_ch03.json", "title": "Class 10 Chemistry (Sindh Textbook Board)", "count": 12 }
+  ],
+  "marqueeRowOne": [
+    "MDCAT · PMDC",
+    "NUMS Medical",
+    "ECAT Engineering",
+    "NUST NET",
+    "FAST-NUCES",
+    "GIKI Entry Test",
+    "CSS · FPSC",
+    "PMS / PCS",
+    "Sindh Board (BISE)",
+    "Punjab Board",
+    "Federal Board (FBISE)"
+  ],
+  "marqueeRowTwo": [
+    "SPSC Sindh",
+    "STS Testing",
+    "PPSC Punjab",
+    "KPPSC",
+    "BPSC Balochistan",
+    "ECP AEC BS-17",
+    "PST / JEST / JST",
+    "NTS / PTS / OTS",
+    "FIA & ASF",
+    "WAPDA Recruitment",
+    "Matric & FSc / ICS"
+  ]
+}

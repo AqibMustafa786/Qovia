@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --color-qovia-primary: #6B7D5C;
+  --color-qovia-accent: #7D8F6D;
+  --color-qovia-dark-card: #708260;
+  --color-qovia-deep: #637454;
+  --color-qovia-dark-border: #8A9B7B;
+  --color-qovia-canvas: #F2F3F5;
+  --color-qovia-surface: #FFFFFF;
+  --color-qovia-border: #E2E5E1;
+  --color-qovia-dot: #D2D8CE;
+  --color-qovia-ink: #1B201C;
+  --color-qovia-muted: #6E7570;
+  --color-qovia-on-dark-muted: #E7EEE2;
+  --color-qovia-success: #2E7D32;
+  --color-qovia-danger: #C62828;
+  --color-qovia-warning: #D97706;
+}
+
+:root {
+  --qovia-primary: #6B7D5C;
+  --qovia-accent: #7D8F6D;
+  --qovia-canvas: #F2F3F5;
+  --qovia-surface: #FFFFFF;
+  --qovia-border: #E2E5E1;
+  --qovia-ink: #1B201C;
+  --qovia-muted: #6E7570;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: #F2F3F5;
+  color: #1B201C;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.tabular-nums {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* 2026 Liquid Glass Surfaces */
+.glass-card {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.84) 0%,
+    rgba(255, 255, 255, 0.62) 100%
+  );
+  backdrop-filter: blur(22px) saturate(165%);
+  -webkit-backdrop-filter: blur(22px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.82);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    0 18px 42px -22px rgba(27, 32, 28, 0.14),
+    0 1px 3px rgba(27, 32, 28, 0.04);
+}
+
+.glass-pill {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.82) 0%,
+    rgba(255, 255, 255, 0.64) 100%
+  );
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 10px 32px -12px rgba(27, 32, 28, 0.14);
+}
+
+.glass-dark {
+  background: linear-gradient(
+    145deg,
+    rgba(27, 32, 28, 0.86) 0%,
+    rgba(27, 32, 28, 0.72) 100%
+  );
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 24px 55px -20px rgba(0, 0, 0, 0.45);
+}
+
+.glass-sage {
+  background: linear-gradient(
+    145deg,
+    rgba(116, 135, 100, 0.94) 0%,
+    rgba(96, 113, 82, 0.92) 100%
+  );
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    0 24px 56px -18px rgba(107, 125, 92, 0.55);
+}
+
+/* Hide scrollbars cleanly for swipeable mobile docks */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Signature QOVIA dot-grid backdrop */
+.bg-qovia-dots {
+  background-image: radial-gradient(#D2D8CE 1.25px, transparent 1.25px);
+  background-size: 24px 24px;
+}
+
+.bg-qovia-dots-dark {
+  background-image: radial-gradient(rgba(213, 224, 206, 0.14) 1.25px, transparent 1.25px);
+  background-size: 26px 26px;
+}
+
+/* Infinite smooth marquees */
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee-left {
+  animation: marquee-left 38s linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right 42s linear infinite;
+}
+
+.marquee-mask {
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 8%,
+    black 92%,
+    transparent 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 8%,
+    black 92%,
+    transparent 100%
+  );
+}
+
+.group:hover .animate-marquee-left,
+.group:hover .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F2F3F5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C5CEC0;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6B7D5C;
+}
