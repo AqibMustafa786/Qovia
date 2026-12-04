@@ -36,40 +36,40 @@ export function Navbar() {
         <div
           className={`pointer-events-auto mx-auto transition-all duration-500 ease-out rounded-full glass-pill ${
             scrolled
-              ? "max-w-4xl py-2 px-3.5 sm:px-5"
+              ? "max-w-5xl py-2 px-4 sm:px-5"
               : "max-w-6xl py-2.5 sm:py-3 px-4 sm:px-6"
           }`}
         >
-          <div className="flex items-center justify-between gap-4">
-            <a href="#" className="focus:outline-none">
-              <QoviaLogo size={28} variant="sage" />
+          <div className="flex items-center justify-between gap-3">
+            <a href="#" className="focus:outline-none shrink-0">
+              <QoviaLogo size={26} variant="sage" />
             </a>
 
-            <nav className="hidden md:flex items-center gap-1">
+            <nav className="hidden lg:flex items-center gap-0.5 shrink-0">
               {NAV_LINKS.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
-                  className="px-3.5 py-2 text-[14px] font-medium text-[#6E7570] hover:text-[#1B201C] rounded-full hover:bg-[#F2F3F5] transition-colors"
+                  className="px-3 py-1.5 text-[13.5px] font-medium text-[#6E7570] hover:text-[#1B201C] rounded-full hover:bg-[#F2F3F5] transition-colors whitespace-nowrap shrink-0"
                 >
                   {link.label}
                 </a>
               ))}
             </nav>
 
-            <div className="hidden md:flex items-center gap-2.5">
+            <div className="hidden lg:flex items-center gap-2 shrink-0">
               <a
                 href="#download"
-                className="px-4 py-2 text-[14px] font-semibold text-[#1B201C] hover:text-[#6B7D5C] transition-colors"
+                className="px-3.5 py-2 text-[13.5px] font-semibold text-[#1B201C] hover:text-[#6B7D5C] transition-colors whitespace-nowrap shrink-0"
               >
                 Web App
               </a>
               <MagneticButton
                 href="#download"
-                className="inline-flex items-center gap-1.5 rounded-full bg-[#6B7D5C] hover:bg-[#5d6e4f] text-white text-[14px] font-semibold px-5 py-2.5 shadow-[0_6px_18px_-6px_rgba(107,125,92,0.55)] transition-colors"
+                className="inline-flex items-center gap-1.5 rounded-full bg-[#6B7D5C] hover:bg-[#5d6e4f] text-white text-[13.5px] font-semibold px-4.5 py-2 shadow-[0_6px_18px_-6px_rgba(107,125,92,0.55)] transition-colors whitespace-nowrap shrink-0"
               >
                 Get QOVIA
-                <ArrowUpRight className="w-4 h-4" />
+                <ArrowUpRight className="w-4 h-4 shrink-0" />
               </MagneticButton>
             </div>
 
@@ -77,7 +77,7 @@ export function Navbar() {
               type="button"
               aria-label="Toggle Menu"
               onClick={() => setMobileOpen((prev) => !prev)}
-              className="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#F2F3F5] text-[#1B201C]"
+              className="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#F2F3F5] text-[#1B201C] shrink-0"
             >
               {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -85,7 +85,7 @@ export function Navbar() {
         </div>
       </motion.header>
 
-      {/* Mobile Drawer */}
+      {/* Mobile & Tablet Drawer */}
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
@@ -93,7 +93,7 @@ export function Navbar() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -12, scale: 0.98 }}
             transition={{ duration: 0.3, ease: PREMIUM_EASE }}
-            className="fixed top-20 left-4 right-4 z-40 md:hidden rounded-[28px] glass-card shadow-2xl p-4"
+            className="fixed top-20 left-4 right-4 z-40 lg:hidden rounded-[28px] glass-card shadow-2xl p-4"
           >
             <div className="flex flex-col gap-1">
               {NAV_LINKS.map((link, i) => (
