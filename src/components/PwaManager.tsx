@@ -27,30 +27,37 @@ export function PwaManager() {
     }
 
     let promptEvent: BeforeInstallPromptEvent | null = null;
+    let heroCtaExited = false;
+    let observer: IntersectionObserver | null = null;
 
     const showIfReady = () => {
-      if (!promptEvent) return;
+      if (!promptEvent || !heroCtaExited) return;
       if (sessionStorage.getItem("qovia_pwa_dismissed") === "1") return;
       setVisible(true);
     };
 
-    const handleScroll = () => {
-      if (window.scrollY > 420) {
-        showIfReady();
-        window.removeEventListener("scroll", handleScroll);
-      }
-    };
+    const ctaEl = document.getElementById("hero-cta-group");
+    if (ctaEl && "IntersectionObserver" in window) {
+      observer = new IntersectionObserver(
+        (entries) => {
+          const entry = entries[0];
+          if (!entry) return;
+          // Eligible only once Hero CTA has completely exited above the viewport
+          heroCtaExited = !entry.isIntersecting && entry.boundingClientRect.bottom <= 0;
+          if (heroCtaExited) {
+            showIfReady();
+          }
+        },
+        { threshold: 0 }
+      );
+      observer.observe(ctaEl);
+    }
 
     const handleBeforeInstall = (e: Event) => {
       e.preventDefault();
       promptEvent = e as BeforeInstallPromptEvent;
       setDeferredPrompt(promptEvent);
-      // Only show once the user has scrolled past the Hero section
-      if (window.scrollY > 420) {
-        showIfReady();
-      } else {
-        window.addEventListener("scroll", handleScroll, { passive: true });
-      }
+      showIfReady();
     };
 
     const handleInstalled = () => {
@@ -63,7 +70,7 @@ export function PwaManager() {
     return () => {
       window.removeEventListener("beforeinstallprompt", handleBeforeInstall);
       window.removeEventListener("appinstalled", handleInstalled);
-      window.removeEventListener("scroll", handleScroll);
+      observer?.disconnect();
     };
   }, []);
 

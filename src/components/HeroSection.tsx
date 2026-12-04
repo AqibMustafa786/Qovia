@@ -123,7 +123,10 @@ export function HeroSection() {
           </DirectionalReveal>
 
           {/* Left + Right directional CTA pair */}
-          <div className="mt-6 sm:mt-7 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-3.5 max-w-md sm:max-w-none mx-auto">
+          <div
+            id="hero-cta-group"
+            className="mt-6 sm:mt-7 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-3.5 max-w-md sm:max-w-none mx-auto"
+          >
             <DirectionalReveal direction="left" delay={0.42} distance={34} className="w-full sm:w-auto">
               <MagneticButton
                 href="#download"
