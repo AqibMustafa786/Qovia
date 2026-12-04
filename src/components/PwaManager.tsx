@@ -26,10 +26,29 @@ export function PwaManager() {
         });
     }
 
+    let promptEvent: BeforeInstallPromptEvent | null = null;
+    let timerId: ReturnType<typeof setTimeout> | null = null;
+
+    const showIfReady = () => {
+      if (!promptEvent) return;
+      if (sessionStorage.getItem("qovia_pwa_dismissed") === "1") return;
+      setVisible(true);
+    };
+
+    const handleScroll = () => {
+      if (window.scrollY > 420) {
+        showIfReady();
+        window.removeEventListener("scroll", handleScroll);
+      }
+    };
+
     const handleBeforeInstall = (e: Event) => {
       e.preventDefault();
-      setDeferredPrompt(e as BeforeInstallPromptEvent);
-      setVisible(true);
+      promptEvent = e as BeforeInstallPromptEvent;
+      setDeferredPrompt(promptEvent);
+      // Delay banner until user scrolls past hero or 8s elapsed so Hero CTAs stay unobstructed
+      window.addEventListener("scroll", handleScroll, { passive: true });
+      timerId = setTimeout(showIfReady, 8000);
     };
 
     const handleInstalled = () => {
@@ -42,8 +61,19 @@ export function PwaManager() {
     return () => {
       window.removeEventListener("beforeinstallprompt", handleBeforeInstall);
       window.removeEventListener("appinstalled", handleInstalled);
+      window.removeEventListener("scroll", handleScroll);
+      if (timerId) clearTimeout(timerId);
     };
   }, []);
+
+  const handleDismiss = () => {
+    setVisible(false);
+    try {
+      sessionStorage.setItem("qovia_pwa_dismissed", "1");
+    } catch {
+      // Ignore storage errors
+    }
+  };
 
   const handleInstall = async () => {
     if (!deferredPrompt) return;
@@ -92,7 +122,7 @@ export function PwaManager() {
               <button
                 type="button"
                 aria-label="Dismiss install prompt"
-                onClick={() => setVisible(false)}
+                onClick={handleDismiss}
                 className="w-8 h-8 rounded-full bg-[#F2F3F5]/80 hover:bg-[#E2E5E1] text-[#6E7570] flex items-center justify-center transition-colors cursor-pointer"
               >
                 <X className="w-4 h-4" />

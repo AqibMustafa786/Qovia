@@ -158,21 +158,27 @@ export function ExploreExams() {
               delay={0.04 * idx}
               distance={28}
             >
-              <div className="h-full rounded-[24px] glass-card p-6 flex flex-col justify-between hover:-translate-y-0.5 transition-transform">
+              <div
+                className={`h-full rounded-[24px] p-6 flex flex-col justify-between hover:-translate-y-0.5 transition-transform ${
+                  exam.status === "live"
+                    ? "glass-card border-t-2 border-t-[#6B7D5C]"
+                    : "bg-white/60 border border-dashed border-[#C5CEC0]"
+                }`}
+              >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-3">
                     <span className="text-[11.5px] font-semibold uppercase tracking-wider text-[#6E7570]">
                       {exam.category}
                     </span>
                     {exam.status === "live" ? (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-[#2E7D32]/12 text-[#2E7D32] px-2.5 py-0.5 text-[11px] font-bold">
-                        <CheckCircle2 className="w-3 h-3" />
+                      <span className="inline-flex items-center gap-1.5 rounded-full bg-[#2E7D32]/12 text-[#2E7D32] px-2.5 py-0.5 text-[11px] font-bold">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#2E7D32] animate-pulse" />
                         Live Now
                       </span>
                     ) : (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-[#6B7D5C]/12 text-[#6B7D5C] px-2.5 py-0.5 text-[11px] font-bold">
+                      <span className="inline-flex items-center gap-1 rounded-full bg-[#F2F3F5] border border-[#E2E5E1] text-[#6E7570] px-2.5 py-0.5 text-[11px] font-bold">
                         <Clock className="w-3 h-3" />
-                        In Progress
+                        Expanding
                       </span>
                     )}
                   </div>

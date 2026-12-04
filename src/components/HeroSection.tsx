@@ -97,7 +97,7 @@ export function HeroSection() {
           />
 
           <DirectionalReveal direction="bottom" delay={0.28} distance={24}>
-            <p className="mt-4 sm:mt-6 text-[15px] sm:text-lg lg:text-xl text-[#6E7570] max-w-[340px] sm:max-w-2xl mx-auto leading-[1.6] sm:leading-relaxed">
+            <p className="mt-3.5 sm:mt-5 text-[15px] sm:text-lg lg:text-xl text-[#6E7570] max-w-[340px] sm:max-w-2xl mx-auto leading-[1.58] sm:leading-relaxed">
               One calm, distraction-free platform for Pakistani students preparing for{" "}
               <span className="text-[#1B201C] font-semibold">
                 MDCAT, ECAT, NUST NET, FPSC, SPSC, STS, ECP &amp; Board Exams
@@ -123,7 +123,7 @@ export function HeroSection() {
           </DirectionalReveal>
 
           {/* Left + Right directional CTA pair */}
-          <div className="mt-8 sm:mt-9 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-3.5 max-w-md sm:max-w-none mx-auto">
+          <div className="mt-6 sm:mt-7 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-3.5 max-w-md sm:max-w-none mx-auto">
             <DirectionalReveal direction="left" delay={0.42} distance={34} className="w-full sm:w-auto">
               <MagneticButton
                 href="#download"
