@@ -27,7 +27,6 @@ export function PwaManager() {
     }
 
     let promptEvent: BeforeInstallPromptEvent | null = null;
-    let timerId: ReturnType<typeof setTimeout> | null = null;
 
     const showIfReady = () => {
       if (!promptEvent) return;
@@ -46,9 +45,12 @@ export function PwaManager() {
       e.preventDefault();
       promptEvent = e as BeforeInstallPromptEvent;
       setDeferredPrompt(promptEvent);
-      // Delay banner until user scrolls past hero or 8s elapsed so Hero CTAs stay unobstructed
-      window.addEventListener("scroll", handleScroll, { passive: true });
-      timerId = setTimeout(showIfReady, 8000);
+      // Only show once the user has scrolled past the Hero section
+      if (window.scrollY > 420) {
+        showIfReady();
+      } else {
+        window.addEventListener("scroll", handleScroll, { passive: true });
+      }
     };
 
     const handleInstalled = () => {
@@ -62,7 +64,6 @@ export function PwaManager() {
       window.removeEventListener("beforeinstallprompt", handleBeforeInstall);
       window.removeEventListener("appinstalled", handleInstalled);
       window.removeEventListener("scroll", handleScroll);
-      if (timerId) clearTimeout(timerId);
     };
   }, []);
 
