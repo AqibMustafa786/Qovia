@@ -54,7 +54,7 @@ export function HeroSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative pt-24 pb-16 sm:pt-36 sm:pb-28 overflow-hidden bg-qovia-dots"
+      className="relative pt-24 pb-16 sm:pt-36 sm:pb-28 overflow-x-clip bg-qovia-dots"
     >
       {/* Ambient 2026 Liquid Glass Mesh Orbs */}
       <div

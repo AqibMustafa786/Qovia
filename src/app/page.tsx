@@ -34,10 +34,10 @@ const PwaManager = dynamic(() =>
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-[#F2F3F5] text-[#1B201C] relative">
+    <div className="min-h-screen w-full max-w-full overflow-x-clip bg-[#F2F3F5] text-[#1B201C] relative">
       <ScrollProgressBar />
       <Navbar />
-      <main>
+      <main className="w-full max-w-full overflow-x-clip">
         <HeroSection />
         <ExamMarquee />
         <BentoFeatures />

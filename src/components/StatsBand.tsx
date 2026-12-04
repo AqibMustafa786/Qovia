@@ -41,7 +41,7 @@ const METRICS = [
 
 export function StatsBand() {
   return (
-    <section className="py-24 sm:py-28 bg-[#1B201C] text-white relative overflow-hidden bg-qovia-dots-dark">
+    <section className="py-20 sm:py-28 bg-[#1B201C] text-white relative overflow-x-clip bg-qovia-dots-dark">
       {/* Ambient sage glow */}
       <div
         aria-hidden="true"

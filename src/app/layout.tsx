@@ -45,7 +45,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className="scroll-smooth overflow-x-clip max-w-full">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
@@ -58,7 +58,7 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="font-sans antialiased bg-[#F2F3F5] text-[#1B201C] selection:bg-[#6B7D5C] selection:text-white overflow-x-hidden">
+      <body className="font-sans antialiased bg-[#F2F3F5] text-[#1B201C] selection:bg-[#6B7D5C] selection:text-white overflow-x-clip max-w-full">
         {children}
       </body>
     </html>

@@ -29,6 +29,13 @@
   --qovia-muted: #6E7570;
 }
 
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+  overscroll-behavior-x: none;
+}
+
 html {
   scroll-behavior: smooth;
   -webkit-tap-highlight-color: transparent;
@@ -44,10 +51,8 @@ body {
   font-variant-numeric: lining-nums tabular-nums;
 }
 
-/* Zero-lag below-the-fold paint skipping */
 .cv-auto {
-  content-visibility: auto;
-  contain-intrinsic-size: 1px 680px;
+  /* Keep natural layout height so fast mobile flick-scroll never jumps */
 }
 
 /* 2026 Liquid Glass Surfaces */
