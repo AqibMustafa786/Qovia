@@ -4,6 +4,7 @@ import { ScrollProgressBar } from "@/components/MotionPrimitives";
 import { Navbar } from "@/components/Navbar";
 import { HeroSection } from "@/components/HeroSection";
 import { ExamMarquee } from "@/components/ExamMarquee";
+import { ExploreExams } from "@/components/ExploreExams";
 import { BentoFeatures } from "@/components/BentoFeatures";
 
 // Code-split below-the-fold sections for instant first paint & zero lag
@@ -40,6 +41,7 @@ export default function HomePage() {
       <main className="w-full max-w-full overflow-x-clip">
         <HeroSection />
         <ExamMarquee />
+        <ExploreExams />
         <BentoFeatures />
         <HowItWorks />
         <AppShowcase />

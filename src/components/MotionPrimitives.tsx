@@ -106,29 +106,29 @@ export function SplitHeadline({
           : "";
         const isHighlight = Boolean(cleanTarget) && clean === cleanTarget;
         return (
-          <span
-            key={`${word}-${idx}`}
-            className="inline-block overflow-hidden align-bottom mr-[0.26em] last:mr-0 pb-[0.08em]"
-          >
-            <motion.span
-              className={`inline-block ${
-                isHighlight ? "text-[#6B7D5C]" : ""
-              }`}
-              variants={{
-                hidden: { y: "110%", opacity: 0 },
-                visible: {
-                  y: "0%",
-                  opacity: 1,
-                  transition: {
-                    duration: 0.65,
-                    ease: PREMIUM_EASE,
+          <React.Fragment key={`${word}-${idx}`}>
+            <span className="inline-block overflow-hidden align-bottom pb-[0.08em]">
+              <motion.span
+                className={`inline-block ${
+                  isHighlight ? "text-[#6B7D5C]" : ""
+                }`}
+                variants={{
+                  hidden: { y: "110%", opacity: 0 },
+                  visible: {
+                    y: "0%",
+                    opacity: 1,
+                    transition: {
+                      duration: 0.65,
+                      ease: PREMIUM_EASE,
+                    },
                   },
-                },
-              }}
-            >
-              {word}
-            </motion.span>
-          </span>
+                }}
+              >
+                {word}
+              </motion.span>
+            </span>
+            {idx < words.length - 1 ? " " : ""}
+          </React.Fragment>
         );
       })}
     </Tag>
@@ -253,23 +253,26 @@ export function AnimatedCounter({
   value,
   suffix = "",
   prefix = "",
-  duration = 1.6,
+  duration = 1.2,
 }: AnimatedCounterProps) {
   const ref = useRef<HTMLSpanElement>(null);
-  const isInView = useInView(ref, { once: true, amount: 0.4 });
-  const [display, setDisplay] = useState(0);
+  const isInView = useInView(ref, { once: true, amount: 0.25 });
+  // Initialize to actual verified value so SSR / initial paint NEVER shows 0
+  const [display, setDisplay] = useState(value);
+  const hasAnimated = useRef(false);
 
   useEffect(() => {
-    if (!isInView) return;
+    if (!isInView || hasAnimated.current) return;
+    hasAnimated.current = true;
+    const startVal = Math.round(value * 0.65);
     const startTime = performance.now();
     let frameId = 0;
 
     const tick = (now: number) => {
       const elapsed = (now - startTime) / (duration * 1000);
       const progress = Math.min(elapsed, 1);
-      // Ease out expo
       const eased = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
-      setDisplay(Math.round(eased * value));
+      setDisplay(Math.round(startVal + eased * (value - startVal)));
       if (progress < 1) {
         frameId = requestAnimationFrame(tick);
       }

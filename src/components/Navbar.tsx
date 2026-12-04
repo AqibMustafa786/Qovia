@@ -7,10 +7,10 @@ import { QoviaLogo } from "./QoviaLogo";
 import { MagneticButton, PREMIUM_EASE } from "./MotionPrimitives";
 
 const NAV_LINKS = [
+  { label: "Explore Exams", href: "#exams" },
   { label: "Features", href: "#features" },
-  { label: "How it works", href: "#how-it-works" },
   { label: "App Preview", href: "#showcase" },
-  { label: "Pricing", href: "#pricing" },
+  { label: "Early Access", href: "#pricing" },
   { label: "FAQ", href: "#faq" },
 ];
 

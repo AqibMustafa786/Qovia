@@ -77,33 +77,49 @@ export function HeroSection() {
             <div className="inline-flex items-center gap-2 rounded-full glass-pill px-3.5 py-1.5 sm:px-4 mb-5 sm:mb-7 max-w-full">
               <span className="flex h-2 w-2 rounded-full bg-[#6B7D5C] animate-pulse shrink-0" />
               <span className="text-[12px] sm:text-[13px] font-semibold tracking-tight text-[#1B201C] whitespace-nowrap">
-                <span className="sm:hidden">Pakistan&apos;s AI Exam Platform</span>
+                <span className="sm:hidden">Adaptive Exam Prep · Pakistan</span>
                 <span className="hidden sm:inline">
-                  Built for Pakistan&apos;s Academic &amp; Competitive Exams
+                  Adaptive Exam Preparation · Built for Pakistan
                 </span>
               </span>
               <span className="inline-flex items-center rounded-full bg-[#6B7D5C]/14 text-[#6B7D5C] px-2 py-0.5 text-[10.5px] sm:text-[11px] font-bold shrink-0">
-                AI-Adaptive
+                Free Access
               </span>
             </div>
           </DirectionalReveal>
 
           <SplitHeadline
             as="h1"
-            text="Master Every Exam. With Calm Precision."
-            highlightWord="Precision."
+            text="Prepare Smarter. Practice Better. Achieve More."
+            highlightWord="More."
             delay={0.12}
-            className="text-[34px] sm:text-6xl lg:text-[72px] font-bold sm:font-extrabold tracking-[-0.035em] sm:tracking-[-0.045em] leading-[1.08] sm:leading-[1.03] text-[#1B201C] px-1 sm:px-0"
+            className="text-[34px] sm:text-6xl lg:text-[70px] font-bold sm:font-extrabold tracking-[-0.035em] sm:tracking-[-0.045em] leading-[1.08] sm:leading-[1.03] text-[#1B201C] px-1 sm:px-0"
           />
 
-          <DirectionalReveal direction="bottom" delay={0.32} distance={28}>
+          <DirectionalReveal direction="bottom" delay={0.28} distance={24}>
             <p className="mt-4 sm:mt-6 text-[15px] sm:text-lg lg:text-xl text-[#6E7570] max-w-[340px] sm:max-w-2xl mx-auto leading-[1.6] sm:leading-relaxed">
-              One calm, adaptive platform for{" "}
+              One calm, distraction-free platform for Pakistani students preparing for{" "}
               <span className="text-[#1B201C] font-semibold">
-                Matric, Inter, MDCAT, ECAT, CSS, FPSC &amp; SPSC
+                MDCAT, ECAT, NUST NET, FPSC, SPSC, STS, ECP &amp; Board Exams
               </span>
-              —with spaced repetition, timed mocks, and verified explanations.
+              .
             </p>
+          </DirectionalReveal>
+
+          {/* 3 Honest Value Bullets */}
+          <DirectionalReveal direction="bottom" delay={0.34} distance={20}>
+            <div className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[13px] sm:text-[14px] font-medium text-[#1B201C]">
+              {[
+                "3,663+ duplicate-free MCQs",
+                "Adaptive 40/30/20/10 revision",
+                "Timed mocks & 51 writing lessons",
+              ].map((pt) => (
+                <span key={pt} className="inline-flex items-center gap-1.5">
+                  <CheckCircle2 className="w-4 h-4 text-[#6B7D5C] shrink-0" />
+                  <span>{pt}</span>
+                </span>
+              ))}
+            </div>
           </DirectionalReveal>
 
           {/* Left + Right directional CTA pair */}
@@ -120,13 +136,13 @@ export function HeroSection() {
 
             <DirectionalReveal direction="right" delay={0.46} distance={34} className="w-full sm:w-auto">
               <MagneticButton
-                href="#showcase"
+                href="#exams"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 rounded-full glass-pill hover:bg-white text-[#1B201C] font-semibold px-7 py-3.5 sm:py-4 text-[15px] transition-all"
               >
                 <span className="flex items-center justify-center w-6 h-6 rounded-full bg-[#6B7D5C]/14 text-[#6B7D5C]">
                   <Play className="w-3 h-3 fill-current ml-0.5" />
                 </span>
-                Explore App Preview
+                Explore Exams
               </MagneticButton>
             </DirectionalReveal>
           </div>

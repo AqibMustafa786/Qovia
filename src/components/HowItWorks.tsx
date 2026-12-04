@@ -12,7 +12,7 @@ const STEPS = [
     title: "Select Your Board, Track & Exam",
     description:
       "Tell QOVIA whether you're preparing for Matric, Intermediate (Sindh, Punjab, FBISE, KPK), MDCAT, ECAT, CSS, or SPSC/FPSC. Pick your subjects, daily goal, and target exam date in under 60 seconds.",
-    badge: "5-Step Guided Onboarding",
+    badge: "Step 1 · Quick Track Setup",
     icon: Compass,
     chips: ["MDCAT · Pre-Medical", "Sindh & Punjab Boards", "Daily Target: 50 MCQs"],
     image: "/images/edu-mcq-books.jpg",

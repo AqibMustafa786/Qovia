@@ -220,10 +220,10 @@ export function BentoFeatures() {
                 </div>
 
                 <h3 className="text-2xl font-bold tracking-[-0.03em] text-[#1B201C]">
-                  Timed Mocks &amp; Past Papers
+                  Timed Mocks &amp; Exam Patterns
                 </h3>
                 <p className="mt-2.5 text-[15px] text-[#6E7570] leading-relaxed">
-                  Real exam pressure with question palettes, mark-for-review flags, auto-submit timers, and official historical papers.
+                  Real exam pressure with question palettes, mark-for-review flags, auto-submit timers, and syllabus-aligned subject weightages.
                 </p>
               </div>
 
@@ -269,19 +269,19 @@ export function BentoFeatures() {
               <div className="mt-7 grid grid-cols-1 sm:grid-cols-3 gap-3">
                 {[
                   {
-                    title: "Essay Outlines",
-                    metric: "Thesis & Structure",
-                    score: "9.2 / 10",
+                    title: "Essay Practice",
+                    metric: "Timed Writing Mode",
+                    score: "2-Hr Timer",
                   },
                   {
-                    title: "Precis & Grammar",
-                    metric: "Correction & Idioms",
-                    score: "450+ Drills",
+                    title: "English Writing",
+                    metric: "10 Structured Topics",
+                    score: "51 Lessons",
                   },
                   {
-                    title: "Textbook Verified",
-                    metric: "Source Page Citations",
-                    score: "100% Traced",
+                    title: "Honest Provenance",
+                    metric: "Clear Source Labels",
+                    score: "Audit-Verified",
                   },
                 ].map((box) => (
                   <div
@@ -358,13 +358,13 @@ export function BentoFeatures() {
               <div className="relative max-w-sm">
                 <div className="inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-3 py-1 text-[11px] font-bold text-[#D5E0CE] mb-4">
                   <Trophy className="w-3.5 h-3.5 text-[#A8BC97]" />
-                  QOVIA EXAM ARENA
+                  ROADMAP · COMING SOON
                 </div>
                 <h3 className="text-xl font-bold tracking-[-0.02em]">
-                  Compete Nationwide in Live Mocks
+                  QOVIA Exam Arena (Planned)
                 </h3>
                 <p className="mt-2 text-[14px] text-[#C2CBC0] leading-relaxed">
-                  Sit scheduled full-length mocks alongside thousands of candidates and unlock city, province, and national percentile rankings.
+                  Our upcoming scheduled mock system where candidates will sit timed papers together and unlock opt-in city, province, and national rankings.
                 </p>
               </div>
 

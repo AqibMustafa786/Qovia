@@ -32,7 +32,7 @@ export function CtaFooter() {
             <div className="relative z-10 max-w-3xl mx-auto text-center">
               <DirectionalReveal direction="top" distance={20}>
                 <span className="inline-flex items-center gap-2 rounded-full bg-white/12 backdrop-blur-md border border-white/20 px-4 py-1.5 text-[12px] font-bold uppercase tracking-[0.14em] text-[#E7EEE2]">
-                  Available on Android · iOS · Web
+                  Web &amp; Android Preview · iOS Coming Soon
                 </span>
               </DirectionalReveal>
 
@@ -46,7 +46,7 @@ export function CtaFooter() {
 
               <DirectionalReveal direction="bottom" delay={0.2} distance={22}>
                 <p className="mt-5 text-base sm:text-lg text-[#D5E0CE] max-w-xl mx-auto leading-relaxed">
-                  Join thousands of Pakistani students preparing smarter for Matric, Intermediate, MDCAT, ECAT, CSS, and FPSC on QOVIA.
+                  Start your structured exam preparation with QOVIA — adaptive practice, timed mocks, and verified explanations in one calm workspace.
                 </p>
               </DirectionalReveal>
 
@@ -127,8 +127,12 @@ export function CtaFooter() {
         </div>
 
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[13px] text-[#6E7570]">
-          <p>© {new Date().getFullYear()} QOVIA. Built with calm precision in Pakistan.</p>
-          <p className="font-medium">Android · iOS · Web</p>
+          <p>© {new Date().getFullYear()} QOVIA. Independent Educational Platform · Pakistan.</p>
+          <p className="font-medium">
+            <a href="mailto:support@qovia.pk" className="hover:text-[#1B201C] transition-colors">
+              support@qovia.pk
+            </a>
+          </p>
         </div>
       </div>
     </footer>
