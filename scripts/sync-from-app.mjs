@@ -158,6 +158,11 @@ function main() {
   const existing = JSON.parse(safeRead(LIVE_JSON_PATH) || "{}");
   const appVersion = parsePubspecVersion(APP_DIR);
   const { totalMcqs, banks } = scanQuestionBanks(APP_DIR);
+  if (totalMcqs === 0 || banks.length === 0) {
+    console.error(`❌ Could not read any question banks from: ${path.join(APP_DIR, "assets", "questions")}`);
+    console.error("   Aborting so existing live data is never overwritten with 0.");
+    process.exit(1);
+  }
   const { writingTopics, writingLessons } = scanWritingSkills(APP_DIR);
   const { examTracks, examCategories } = scanExamCatalog(APP_DIR);
 

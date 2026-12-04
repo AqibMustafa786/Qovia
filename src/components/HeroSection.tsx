@@ -2,6 +2,7 @@
 
 import React, { useRef, useState } from "react";
 import Image from "next/image";
+import qoviaLive from "@/data/qovia-live.json";
 import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
 import {
   ArrowRight,
@@ -110,9 +111,9 @@ export function HeroSection() {
           <DirectionalReveal direction="bottom" delay={0.34} distance={20}>
             <div className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[13px] sm:text-[14px] font-medium text-[#1B201C]">
               {[
-                "3,663+ duplicate-free MCQs",
+                `${qoviaLive.stats.totalMcqs.toLocaleString()}+ verified MCQs`,
                 "Adaptive 40/30/20/10 revision",
-                "Timed mocks & 51 writing lessons",
+                `Timed mocks & ${qoviaLive.stats.writingLessons} writing lessons`,
               ].map((pt) => (
                 <span key={pt} className="inline-flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-[#6B7D5C] shrink-0" />

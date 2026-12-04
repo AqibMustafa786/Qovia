@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import qoviaLive from "@/data/qovia-live.json";
 import { ArrowRight, Check, Clock, Sparkles } from "lucide-react";
 import {
   DirectionalReveal,
@@ -20,10 +21,10 @@ const TIERS = [
     href: "#download",
     dir: "left" as const,
     features: [
-      "Full access to 3,663+ verified unique MCQs",
+      `Full access to ${qoviaLive.stats.totalMcqs.toLocaleString()}+ verified unique MCQs`,
       "Adaptive 40/30/20/10 practice & mistake clearing",
       "Timed mock simulations & question palette",
-      "51 structured English writing lessons (10 topics)",
+      `${qoviaLive.stats.writingLessons} structured English writing lessons (${qoviaLive.stats.writingTopics} topics)`,
       "Bookmarks, daily streaks & study calendar",
       "Zero ads and zero third-party trackers",
     ],

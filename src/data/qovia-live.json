@@ -1,25 +1,66 @@
 {
   "appVersion": "0.9.5",
   "appPath": "D:\\QOVIA v0.9.5\\QOVIA",
-  "lastSyncedAt": "2026-12-04T06:15:00+05:00",
+  "lastSyncedAt": "2026-12-04T03:15:23.325Z",
   "stats": {
-    "totalMcqs": 3663,
-    "examCategories": 27,
+    "totalMcqs": 3842,
+    "examCategories": 28,
     "examTracks": 9,
     "writingTopics": 10,
     "writingLessons": 51,
     "educationBoards": 6
   },
   "questionBanks": [
-    { "file": "one_paper_phase01.json", "title": "One-Paper Phase 1 (FPSC/PPSC/SPSC/STS/FIA)", "count": 1000 },
-    { "file": "engineering_master.json", "title": "Engineering Entry Test Master Bank (ECAT/NUST/FAST/GIKI)", "count": 808 },
-    { "file": "jst_science_sindh.json", "title": "Sindh JST Science Question Bank", "count": 436 },
-    { "file": "ecp_aec_bs17.json", "title": "ECP Assistant Election Commissioner (BS-17)", "count": 430 },
-    { "file": "mdcat_pmdc.json", "title": "PM&DC MDCAT Question Bank", "count": 419 },
-    { "file": "jest_sindh.json", "title": "Sindh JEST Question Bank", "count": 216 },
-    { "file": "pst_sindh.json", "title": "Sindh PST Question Bank", "count": 199 },
-    { "file": "one_paper_phase02.json", "title": "One-Paper Phase 2", "count": 143 },
-    { "file": "chemistry_class10_stb_ch03.json", "title": "Class 10 Chemistry (Sindh Textbook Board)", "count": 12 }
+    {
+      "file": "one_paper_phase01.json",
+      "title": "QOVIA One-Paper Recruitment Bank — Phase 01",
+      "count": 1000
+    },
+    {
+      "file": "engineering_master.json",
+      "title": "QOVIA Engineering Entry Test Master Bank",
+      "count": 808
+    },
+    {
+      "file": "jst_science_sindh.json",
+      "title": "QOVIA Sindh JST Science (Junior Science Teacher) Question Bank",
+      "count": 436
+    },
+    {
+      "file": "ecp_aec_bs17.json",
+      "title": "ECP Assistant Election Commissioner (BS-17) — Verified Practice Bank",
+      "count": 430
+    },
+    {
+      "file": "mdcat_pmdc.json",
+      "title": "PM&DC MDCAT 2026 — Verified Syllabus Practice Bank",
+      "count": 419
+    },
+    {
+      "file": "jest_sindh.json",
+      "title": "QOVIA Sindh JEST (Junior Elementary School Teacher) Question Bank",
+      "count": 216
+    },
+    {
+      "file": "pst_sindh.json",
+      "title": "QOVIA Sindh PST (Primary School Teacher) Question Bank",
+      "count": 199
+    },
+    {
+      "file": "past_papers_verified.json",
+      "title": "QOVIA Verified Past Papers Bank (FPSC, FIA, SPSC, STS, PPSC, ECAT, NUST, ECP, MDCAT)",
+      "count": 173
+    },
+    {
+      "file": "one_paper_phase02.json",
+      "title": "QOVIA One-Paper Recruitment Bank — Phase 02",
+      "count": 143
+    },
+    {
+      "file": "chemistry_class10_stb_ch03.json",
+      "title": "chemistry_class10_stb_ch03",
+      "count": 18
+    }
   ],
   "marqueeRowOne": [
     "MDCAT · PMDC",

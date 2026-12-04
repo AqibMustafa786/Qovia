@@ -27,24 +27,25 @@ Whenever you build a new screen, add a new feature, or have an idea for the webs
 <!-- AUTO-SYNC-START -->
 - **App Version:** `v0.9.5`
 - **Source Folder:** `D:\QOVIA v0.9.5\QOVIA`
-- **Last Synced:** `2026-12-04T06:15:00+05:00`
-- **Verified Unique MCQs:** **3,663**
-- **Exam Categories:** **27** across **9** tracks
+- **Last Synced:** `2026-12-04T03:15:23.325Z`
+- **Verified Unique MCQs:** **3,842**
+- **Exam Categories:** **28** across **9** tracks
 - **English Writing Lessons:** **51** lessons across **10** topics
 - **Education Boards:** **6**
 
 ### Live Question Banks Detected
 | File | Bank Title | MCQs |
 | :--- | :--- | ---: |
-| `one_paper_phase01.json` | One-Paper Phase 1 (FPSC/PPSC/SPSC/STS/FIA) | **1,000** |
-| `engineering_master.json` | Engineering Entry Test Master Bank (ECAT/NUST/FAST/GIKI) | **808** |
-| `jst_science_sindh.json` | Sindh JST Science Question Bank | **436** |
-| `ecp_aec_bs17.json` | ECP Assistant Election Commissioner (BS-17) | **430** |
-| `mdcat_pmdc.json` | PM&DC MDCAT Question Bank | **419** |
-| `jest_sindh.json` | Sindh JEST Question Bank | **216** |
-| `pst_sindh.json` | Sindh PST Question Bank | **199** |
-| `one_paper_phase02.json` | One-Paper Phase 2 | **143** |
-| `chemistry_class10_stb_ch03.json` | Class 10 Chemistry (Sindh Textbook Board) | **12** |
+| `one_paper_phase01.json` | QOVIA One-Paper Recruitment Bank — Phase 01 | **1,000** |
+| `engineering_master.json` | QOVIA Engineering Entry Test Master Bank | **808** |
+| `jst_science_sindh.json` | QOVIA Sindh JST Science (Junior Science Teacher) Question Bank | **436** |
+| `ecp_aec_bs17.json` | ECP Assistant Election Commissioner (BS-17) — Verified Practice Bank | **430** |
+| `mdcat_pmdc.json` | PM&DC MDCAT 2026 — Verified Syllabus Practice Bank | **419** |
+| `jest_sindh.json` | QOVIA Sindh JEST (Junior Elementary School Teacher) Question Bank | **216** |
+| `pst_sindh.json` | QOVIA Sindh PST (Primary School Teacher) Question Bank | **199** |
+| `past_papers_verified.json` | QOVIA Verified Past Papers Bank (FPSC, FIA, SPSC, STS, PPSC, ECAT, NUST, ECP, MDCAT) | **173** |
+| `one_paper_phase02.json` | QOVIA One-Paper Recruitment Bank — Phase 02 | **143** |
+| `chemistry_class10_stb_ch03.json` | chemistry_class10_stb_ch03 | **18** |
 <!-- AUTO-SYNC-END -->
 
 ---
