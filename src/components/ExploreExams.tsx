@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, Clock } from "lucide-react";
-import { DirectionalReveal, PREMIUM_EASE, SplitHeadline } from "./MotionPrimitives";
+import { DirectionalReveal, SplitHeadline } from "./MotionPrimitives";
 
 interface ExamItem {
   id: string;
@@ -212,16 +212,14 @@ export function ExploreExams() {
 
         {/* ============================================================
             ASYMMETRIC SPOTLIGHT ROW (7-Col Charcoal + 5-Col Sage)
+            3D Perspective Fly-In From Beyond Screen Edges
            ============================================================ */}
         <AnimatePresence mode="popLayout">
           {spotlightCards.length > 0 && (
             <motion.div
               key="spotlight-row"
               layout
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -16, scale: 0.98 }}
-              transition={{ duration: 0.5, ease: PREMIUM_EASE }}
+              style={{ perspective: 1400 }}
               className="mt-10 sm:mt-12 grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6"
             >
               {spotlightCards.map((exam, i) => {
@@ -230,14 +228,33 @@ export function ExploreExams() {
                   <motion.div
                     key={exam.id}
                     layout
-                    initial={{ opacity: 0, y: 34, scale: 0.97 }}
-                    whileInView={{ opacity: 1, y: 0, scale: 1 }}
-                    viewport={{ once: true, amount: 0.15 }}
+                    initial={{
+                      opacity: 0,
+                      x: isDark ? -220 : 220,
+                      y: 70,
+                      rotateY: isDark ? 16 : -16,
+                      rotateZ: isDark ? -2.5 : 2.5,
+                      scale: 0.88,
+                    }}
+                    whileInView={{
+                      opacity: 1,
+                      x: 0,
+                      y: 0,
+                      rotateY: 0,
+                      rotateZ: 0,
+                      scale: 1,
+                    }}
+                    exit={{ opacity: 0, scale: 0.94, y: -20 }}
+                    viewport={{ once: true, amount: 0.08 }}
                     whileHover={{ y: -7 }}
                     transition={{
-                      duration: 0.6,
-                      delay: i * 0.08,
-                      ease: PREMIUM_EASE,
+                      duration: 0.88,
+                      delay: i * 0.1,
+                      ease: [0.16, 1, 0.3, 1],
+                    }}
+                    style={{
+                      transformStyle: "preserve-3d",
+                      willChange: "transform, opacity",
                     }}
                     className={isDark ? "lg:col-span-7" : "lg:col-span-5"}
                   >
@@ -318,28 +335,53 @@ export function ExploreExams() {
         </AnimatePresence>
 
         {/* ============================================================
-            FLOATING WEIGHTLESS BENTO GRID (Remaining Live & Expanding)
+            FLOATING WEIGHTLESS BENTO GRID (3D Off-Screen Swoop-In)
            ============================================================ */}
         <motion.div
           layout
+          style={{ perspective: 1400 }}
           className="mt-5 lg:mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6"
         >
           <AnimatePresence mode="popLayout">
             {regularCards.map((exam, idx) => {
               const isLive = exam.status === "live";
+              const col = idx % 3;
+              const startX = col === 0 ? -190 : col === 2 ? 190 : 0;
+              const startY = col === 1 ? 140 : 85;
+              const startRotateY = col === 0 ? 15 : col === 2 ? -15 : 0;
+              const startRotateX = col === 1 ? 16 : 8;
+
               return (
                 <motion.div
                   key={exam.id}
                   layout
-                  initial={{ opacity: 0, y: 30, scale: 0.96 }}
-                  animate={{ opacity: 1, y: 0, scale: 1 }}
-                  exit={{ opacity: 0, y: -18, scale: 0.95 }}
+                  initial={{
+                    opacity: 0,
+                    x: startX,
+                    y: startY,
+                    rotateY: startRotateY,
+                    rotateX: startRotateX,
+                    scale: 0.86,
+                  }}
+                  whileInView={{
+                    opacity: 1,
+                    x: 0,
+                    y: 0,
+                    rotateY: 0,
+                    rotateX: 0,
+                    scale: 1,
+                  }}
+                  exit={{ opacity: 0, y: -24, scale: 0.94 }}
+                  viewport={{ once: true, amount: 0.06 }}
                   whileHover={{ y: -6 }}
                   transition={{
-                    type: "spring",
-                    stiffness: 220,
-                    damping: 24,
-                    delay: idx * 0.04,
+                    duration: 0.85,
+                    delay: col * 0.09,
+                    ease: [0.16, 1, 0.3, 1],
+                  }}
+                  style={{
+                    transformStyle: "preserve-3d",
+                    willChange: "transform, opacity",
                   }}
                 >
                   <div
