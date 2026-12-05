@@ -60,28 +60,38 @@ export function HeroSection() {
           <clipPath id="qovia-wacaco-corner-card" clipPathUnits="objectBoundingBox">
             <path d="M 0.935 0.02 Q 1 0 1 0.095 V 0.91 Q 1 1 0.91 1 H 0.095 Q 0 1 0.05 0.915 L 0.865 0.065 Q 0.895 0.032 0.935 0.02 Z" />
           </clipPath>
+
+          {/* Mobile sculptural photo with exact 45° bottom-right diagonal notch */}
+          <clipPath id="qovia-wacaco-mobile-main" clipPathUnits="objectBoundingBox">
+            <path d="M 0.065 0 H 0.935 Q 1 0 1 0.075 V 0.43 Q 1 0.485 0.962 0.528 L 0.575 0.955 Q 0.54 1 0.485 1 H 0.065 Q 0 1 0 0.925 V 0.075 Q 0 0 0.065 0 Z" />
+          </clipPath>
+
+          {/* Mobile parallel bottom-right 45° diagonal floating corner card */}
+          <clipPath id="qovia-wacaco-mobile-corner" clipPathUnits="objectBoundingBox">
+            <path d="M 0.915 0.03 Q 1 0 1 0.11 V 0.89 Q 1 1 0.89 1 H 0.12 Q 0 1 0.07 0.895 L 0.84 0.08 Q 0.875 0.045 0.915 0.03 Z" />
+          </clipPath>
         </defs>
       </svg>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* ============================================================
-            DESKTOP WACACO SCULPTURAL L-SHAPED HERO (lg: 1024px+)
+            TABLET & DESKTOP WACACO SCULPTURAL L-SHAPED HERO (md: 768px+)
            ============================================================ */}
-        <div className="hidden lg:block relative w-full h-[640px] xl:h-[680px]">
+        <div className="hidden md:block relative w-full h-[500px] lg:h-[640px] xl:h-[680px]">
           {/* TOP-LEFT CARVED EDITORIAL BLOCK (occupies the L-shape cutout cleanly) */}
-          <div className="absolute top-0 left-0 w-[46.5%] h-[42.5%] z-20 flex flex-col justify-between pr-6 pb-4">
-            {/* Oversized Condensed Brand Lockup: QOVIA | PREP 26 */}
+          <div className="absolute top-0 left-0 w-[46.5%] h-[42.5%] z-20 flex flex-col justify-between pr-4 lg:pr-6 pb-3 lg:pb-4">
+            {/* Oversized Condensed Brand Lockup: QOVIA | PREP v1 */}
             <DirectionalReveal direction="top" delay={0.04} distance={22}>
-              <div className="flex items-center gap-5">
-                <h1 className="text-[76px] xl:text-[86px] font-black tracking-[-0.06em] leading-[0.88] text-[#1B201C] select-none">
+              <div className="flex items-center gap-3.5 lg:gap-5">
+                <h1 className="text-[52px] lg:text-[76px] xl:text-[86px] font-black tracking-[-0.06em] leading-[0.88] text-[#1B201C] select-none">
                   QOVIA
                 </h1>
-                <span className="h-16 w-[2px] bg-[#1B201C]/25 shrink-0" />
+                <span className="h-11 lg:h-16 w-[2px] bg-[#1B201C]/25 shrink-0" />
                 <div className="flex flex-col leading-none">
-                  <span className="text-[19px] font-bold tracking-[0.14em] uppercase text-[#6B7D5C]">
+                  <span className="text-[13px] lg:text-[19px] font-bold tracking-[0.14em] uppercase text-[#6B7D5C]">
                     PREP
                   </span>
-                  <span className="text-[44px] font-extrabold tracking-[-0.04em] text-[#6B7D5C] leading-[0.88] mt-1 tabular-nums">
+                  <span className="text-[30px] lg:text-[44px] font-extrabold tracking-[-0.04em] text-[#6B7D5C] leading-[0.88] mt-0.5 lg:mt-1 tabular-nums">
                     v1
                   </span>
                 </div>
@@ -90,9 +100,9 @@ export function HeroSection() {
 
             {/* Signature Mini-Thumbnail + Tight Copy + Pill Buttons Row */}
             <DirectionalReveal direction="left" delay={0.14} distance={28}>
-              <div className="flex items-center gap-4 mt-4">
+              <div className="flex items-center gap-3 lg:gap-4 mt-2 lg:mt-4">
                 {/* Rounded-square close-up thumbnail */}
-                <div className="relative w-[108px] h-[108px] rounded-[22px] overflow-hidden border border-[#E2E5E1] bg-[#E7EEE2] shrink-0 shadow-[0_14px_30px_-14px_rgba(27,32,28,0.22)]">
+                <div className="relative w-[76px] h-[76px] lg:w-[108px] lg:h-[108px] rounded-[18px] lg:rounded-[22px] overflow-hidden border border-[#E2E5E1] bg-[#E7EEE2] shrink-0 shadow-[0_14px_30px_-14px_rgba(27,32,28,0.22)]">
                   <Image
                     src="/images/edu-mcq-books.jpg"
                     alt="QOVIA verified exam preparation books"
@@ -104,7 +114,7 @@ export function HeroSection() {
                 </div>
 
                 <div className="min-w-0 flex-1">
-                  <p className="text-[14.5px] leading-[1.48] text-[#6E7570] max-w-[330px]">
+                  <p className="text-[12px] lg:text-[14.5px] leading-[1.42] lg:leading-[1.48] text-[#6E7570] max-w-[330px]">
                     Prepare smarter for{" "}
                     <strong className="text-[#1B201C]">
                       MDCAT, ECAT, NUST, FPSC, SPSC &amp; Boards
@@ -115,25 +125,25 @@ export function HeroSection() {
                   {/* Wacaco-exact Pill Action Bar */}
                   <div
                     id="hero-cta-group"
-                    className="mt-3.5 flex items-center gap-2"
+                    className="mt-2.5 lg:mt-3.5 flex items-center gap-1.5 lg:gap-2"
                   >
                     <MagneticButton
                       href="#download"
-                      className="inline-flex items-center justify-center rounded-full border border-[#1B201C]/30 bg-white/80 hover:bg-[#1B201C] hover:text-white text-[#1B201C] text-[12px] font-bold uppercase tracking-[0.08em] px-4 py-2.5 transition-colors"
+                      className="inline-flex items-center justify-center rounded-full border border-[#1B201C]/30 bg-white/80 hover:bg-[#1B201C] hover:text-white text-[#1B201C] text-[10.5px] lg:text-[12px] font-bold uppercase tracking-[0.08em] px-3 lg:px-4 py-2 lg:py-2.5 transition-colors whitespace-nowrap"
                     >
                       START FREE
                     </MagneticButton>
                     <MagneticButton
                       href="#exams"
-                      className="inline-flex items-center justify-center rounded-full border border-[#1B201C]/30 bg-white/80 hover:bg-[#6B7D5C] hover:border-[#6B7D5C] hover:text-white text-[#1B201C] text-[12px] font-bold uppercase tracking-[0.08em] px-4 py-2.5 transition-colors"
+                      className="inline-flex items-center justify-center rounded-full border border-[#1B201C]/30 bg-white/80 hover:bg-[#6B7D5C] hover:border-[#6B7D5C] hover:text-white text-[#1B201C] text-[10.5px] lg:text-[12px] font-bold uppercase tracking-[0.08em] px-3 lg:px-4 py-2 lg:py-2.5 transition-colors whitespace-nowrap"
                     >
                       EXPLORE EXAMS
                     </MagneticButton>
                     <MagneticButton
                       href="#download"
-                      className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#6B7D5C] hover:bg-[#5b6c4e] text-white shadow-md transition-transform hover:rotate-45"
+                      className="inline-flex items-center justify-center w-8 h-8 lg:w-10 lg:h-10 rounded-full bg-[#6B7D5C] hover:bg-[#5b6c4e] text-white shadow-md transition-transform hover:rotate-45 shrink-0"
                     >
-                      <ArrowUpRight className="w-4 h-4" />
+                      <ArrowUpRight className="w-3.5 h-3.5 lg:w-4 lg:h-4" />
                     </MagneticButton>
                   </div>
                 </div>
@@ -210,38 +220,38 @@ export function HeroSection() {
         </div>
 
         {/* ============================================================
-            MOBILE & TABLET RESPONSIVE LAYOUT (< 1024px)
+            MOBILE SCULPTURAL WACACO HERO (< 768px) — SAME VISUAL DNA!
            ============================================================ */}
-        <div className="lg:hidden space-y-5">
-          {/* Editorial Lockup Card */}
-          <div className="rounded-[26px] glass-card p-5 sm:p-7">
+        <div className="md:hidden space-y-5">
+          {/* Borderless Editorial Lockup matching Desktop */}
+          <div className="px-0.5">
             <div className="flex items-center gap-3.5">
-              <h1 className="text-[46px] sm:text-[64px] font-black tracking-[-0.055em] leading-[0.9] text-[#1B201C]">
+              <h1 className="text-[48px] sm:text-[60px] font-black tracking-[-0.06em] leading-[0.88] text-[#1B201C]">
                 QOVIA
               </h1>
-              <span className="h-11 sm:h-14 w-[2px] bg-[#1B201C]/20 shrink-0" />
+              <span className="h-11 sm:h-14 w-[2px] bg-[#1B201C]/22 shrink-0" />
               <div className="flex flex-col leading-none">
                 <span className="text-[12px] sm:text-[14px] font-bold tracking-[0.14em] uppercase text-[#6B7D5C]">
                   PREP
                 </span>
-                <span className="text-[26px] sm:text-[34px] font-extrabold text-[#6B7D5C] leading-[0.9] mt-0.5 tabular-nums">
+                <span className="text-[28px] sm:text-[34px] font-extrabold text-[#6B7D5C] leading-[0.88] mt-0.5 tabular-nums">
                   v1
                 </span>
               </div>
             </div>
 
             <div className="mt-4 flex items-center gap-3.5">
-              <div className="relative w-18 h-18 sm:w-22 sm:h-22 rounded-2xl overflow-hidden border border-[#E2E5E1] shrink-0">
+              <div className="relative w-20 h-20 rounded-[18px] overflow-hidden border border-[#E2E5E1] bg-[#E7EEE2] shrink-0 shadow-sm">
                 <Image
                   src="/images/edu-mcq-books.jpg"
                   alt="QOVIA verified exam preparation books"
                   fill
-                  sizes="88px"
+                  sizes="84px"
                   quality={80}
                   className="object-cover"
                 />
               </div>
-              <p className="text-[13.5px] sm:text-[15px] leading-relaxed text-[#6E7570]">
+              <p className="text-[13px] sm:text-[14.5px] leading-[1.48] text-[#6E7570]">
                 Prepare smarter for{" "}
                 <strong className="text-[#1B201C]">
                   MDCAT, ECAT, NUST, FPSC, SPSC &amp; Boards
@@ -250,57 +260,75 @@ export function HeroSection() {
               </p>
             </div>
 
+            {/* Wacaco-exact Pill Action Row on Mobile */}
             <div
               id="hero-cta-group-mobile"
-              className="mt-5 flex flex-wrap items-center gap-2"
+              className="mt-4 flex items-center gap-2"
             >
               <a
                 href="#download"
-                className="flex-1 inline-flex items-center justify-center rounded-full bg-[#6B7D5C] text-white text-[12.5px] font-bold uppercase tracking-[0.08em] px-4 py-3"
+                className="flex-1 inline-flex items-center justify-center rounded-full border border-[#1B201C]/30 bg-white/85 text-[#1B201C] text-[11.5px] font-bold uppercase tracking-[0.08em] px-3.5 py-2.5 whitespace-nowrap"
               >
-                Start Free
+                START FREE
               </a>
               <a
                 href="#exams"
-                className="flex-1 inline-flex items-center justify-center rounded-full border border-[#1B201C]/25 bg-white text-[#1B201C] text-[12.5px] font-bold uppercase tracking-[0.08em] px-4 py-3"
+                className="flex-1 inline-flex items-center justify-center rounded-full border border-[#1B201C]/30 bg-white/85 text-[#1B201C] text-[11.5px] font-bold uppercase tracking-[0.08em] px-3.5 py-2.5 whitespace-nowrap"
               >
-                Explore Exams
+                EXPLORE EXAMS
+              </a>
+              <a
+                href="#download"
+                aria-label="Start QOVIA Free"
+                className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#6B7D5C] text-white shadow-md shrink-0"
+              >
+                <ArrowUpRight className="w-4 h-4" />
               </a>
             </div>
           </div>
 
-          {/* Cinematic Hero Visual + Corner Device Split */}
-          <div className="grid grid-cols-1 sm:grid-cols-12 gap-4">
-            <div className="sm:col-span-8 relative rounded-[26px] overflow-hidden aspect-[16/10] bg-[#1B201C] shadow-lg">
+          {/* Single Sculptural 45° Diagonal-Notched Cinematic Stage + Parallel Corner Card */}
+          <div className="relative w-full h-[300px] sm:h-[370px]">
+            {/* Main Cinematic Study Photo with 45° Bottom-Right Chamfer */}
+            <div
+              style={{ clipPath: "url(#qovia-wacaco-mobile-main)" }}
+              className="absolute inset-0 w-full h-full bg-[#1B201C] overflow-hidden"
+            >
               <Image
                 src="/images/hero-wacaco-scene.jpg"
                 alt="Calm editorial exam preparation study session"
                 fill
                 priority
                 quality={82}
-                sizes="(max-width: 640px) 100vw, 66vw"
-                className="object-cover"
+                sizes="100vw"
+                className="object-cover object-center"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#1B201C]/50 via-transparent to-transparent" />
-              <div className="absolute bottom-3 left-3 flex flex-wrap gap-2">
-                <span className="rounded-full bg-[#1B201C]/75 backdrop-blur-md text-white px-3 py-1.5 text-[11.5px] font-semibold">
+              <div className="absolute inset-0 bg-gradient-to-t from-[#1B201C]/55 via-transparent to-transparent" />
+              <div className="absolute bottom-3.5 left-3.5">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-[#1B201C]/78 backdrop-blur-md border border-white/15 text-white px-3 py-1.5 text-[11px] font-semibold">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#8FA37E]" />
                   {qoviaLive.stats.totalMcqs.toLocaleString()}+ Verified MCQs
                 </span>
               </div>
             </div>
 
-            <div className="sm:col-span-4 relative rounded-[26px] overflow-hidden aspect-[16/9] sm:aspect-auto bg-[#252B26] shadow-lg">
+            {/* Parallel 45° Diagonal Corner Device Card */}
+            <div
+              style={{ clipPath: "url(#qovia-wacaco-mobile-corner)" }}
+              className="absolute bottom-0 right-0 w-[44%] h-[49%] z-20 bg-[#252B26] overflow-hidden"
+            >
               <Image
                 src="/images/hero-wacaco-corner.jpg"
-                alt="QOVIA sage-olive device macro"
+                alt="QOVIA matte sage-olive device macro"
                 fill
                 quality={82}
-                sizes="(max-width: 640px) 100vw, 33vw"
-                className="object-cover"
+                sizes="200px"
+                className="object-cover object-center"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#1B201C]/70 via-transparent to-transparent" />
               <a
                 href="#showcase"
-                className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-white/92 text-[#1B201C] px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider"
+                className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 rounded-full bg-white/92 text-[#1B201C] px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider shadow"
               >
                 Preview
                 <ArrowUpRight className="w-3 h-3" />

@@ -36,10 +36,10 @@ export function PwaManager() {
       setVisible(true);
     };
 
-    const isDesktop = window.matchMedia("(min-width: 1024px)").matches;
+    const isDesktopOrTablet = window.matchMedia("(min-width: 768px)").matches;
     const ctaEl =
       document.getElementById(
-        isDesktop ? "hero-cta-group" : "hero-cta-group-mobile"
+        isDesktopOrTablet ? "hero-cta-group" : "hero-cta-group-mobile"
       ) || document.getElementById("hero-cta-group");
     if (ctaEl && "IntersectionObserver" in window) {
       observer = new IntersectionObserver(
