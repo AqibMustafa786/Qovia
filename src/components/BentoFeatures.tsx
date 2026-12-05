@@ -32,7 +32,7 @@ const STREAK_CELLS = [
   1, 2, 3, 3, 3, 3, 3,
 ];
 
-export function BentoFeatures() {
+function LiveMockClock() {
   const [secondsLeft, setSecondsLeft] = useState(5384); // 01:29:44
 
   useEffect(() => {
@@ -46,6 +46,14 @@ export function BentoFeatures() {
   const mins = String(Math.floor((secondsLeft % 3600) / 60)).padStart(2, "0");
   const secs = String(secondsLeft % 60).padStart(2, "0");
 
+  return (
+    <div className="rounded-full bg-[#F2F3F5] border border-[#E2E5E1] px-3.5 py-1.5 text-[13px] font-bold text-[#1B201C] tabular-nums">
+      {hrs}:{mins}:{secs}
+    </div>
+  );
+}
+
+export function BentoFeatures() {
   return (
     <section id="features" className="py-24 sm:py-36 relative overflow-x-clip">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -214,9 +222,7 @@ export function BentoFeatures() {
                   <div className="w-11 h-11 rounded-2xl bg-[#1B201C] text-white flex items-center justify-center">
                     <Clock className="w-5 h-5" />
                   </div>
-                  <div className="rounded-full bg-[#F2F3F5] border border-[#E2E5E1] px-3.5 py-1.5 text-[13px] font-bold text-[#1B201C] tabular-nums">
-                    {hrs}:{mins}:{secs}
-                  </div>
+                  <LiveMockClock />
                 </div>
 
                 <h3 className="text-2xl font-bold tracking-[-0.03em] text-[#1B201C]">

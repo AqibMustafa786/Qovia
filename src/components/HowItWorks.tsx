@@ -60,7 +60,7 @@ export function HowItWorks() {
   return (
     <section
       id="how-it-works"
-      className="py-24 sm:py-36 bg-white border-y border-[#E2E5E1] relative overflow-hidden cv-auto"
+      className="py-24 sm:py-36 bg-white border-y border-[#E2E5E1] relative overflow-x-clip"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto">
