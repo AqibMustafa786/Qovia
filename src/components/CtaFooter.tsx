@@ -104,6 +104,7 @@ export function CtaFooter() {
             </h4>
             <ul className="mt-5 space-y-3.5 text-[14.5px] text-[#6E7570]">
               <li><a href="#exams" className="hover:text-[#1B201C] transition-colors">Explore Exams</a></li>
+              <li><a href="/past-papers" className="hover:text-[#1B201C] transition-colors">CSS Past Papers</a></li>
               <li><a href="#features" className="hover:text-[#1B201C] transition-colors">Features</a></li>
               <li><a href="#how-it-works" className="hover:text-[#1B201C] transition-colors">How it works</a></li>
               <li><a href="#showcase" className="hover:text-[#1B201C] transition-colors">App Preview</a></li>
