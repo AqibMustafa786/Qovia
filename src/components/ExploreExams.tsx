@@ -23,7 +23,7 @@ const EXAMS: ExamItem[] = [
     num: "01",
     name: "FPSC · PPSC · SPSC · STS · FIA",
     category: "Government One-Paper",
-    countDisplay: "1,143",
+    countDisplay: "1,474",
     countLabel: "Verified MCQs",
     status: "live",
     subjects: ["GK", "Pak Studies", "Current Affairs", "Islamiat", "English", "Science"],
@@ -34,15 +34,25 @@ const EXAMS: ExamItem[] = [
     num: "02",
     name: "ECAT · NUST NET · FAST · GIKI",
     category: "Engineering Entry Tests",
-    countDisplay: "808",
+    countDisplay: "1,348",
     countLabel: "Verified MCQs",
     status: "live",
     subjects: ["Mathematics", "Physics", "Chemistry", "English", "CS"],
     featured: "sage",
   },
   {
-    id: "jst",
+    id: "medical",
     num: "03",
+    name: "MDCAT (PM&DC) & NUMS 2026",
+    category: "Medical Entry Tests",
+    countDisplay: "749",
+    countLabel: "Verified MCQs",
+    status: "live",
+    subjects: ["Biology", "Chemistry", "Physics", "English", "Logical Reasoning"],
+  },
+  {
+    id: "jst",
+    num: "04",
     name: "Sindh JST Science",
     category: "Teaching Recruitment",
     countDisplay: "436",
@@ -52,23 +62,13 @@ const EXAMS: ExamItem[] = [
   },
   {
     id: "ecp",
-    num: "04",
+    num: "05",
     name: "ECP (AEC BS-17)",
     category: "Election Commission",
     countDisplay: "430",
     countLabel: "Verified MCQs",
     status: "live",
     subjects: ["Constitution", "Elections Act 2017", "Reasoning", "GK", "English"],
-  },
-  {
-    id: "mdcat",
-    num: "05",
-    name: "MDCAT (PM&DC)",
-    category: "Medical Entry Test",
-    countDisplay: "419",
-    countLabel: "Verified MCQs",
-    status: "live",
-    subjects: ["Biology", "Chemistry", "Physics", "English", "Logical Reasoning"],
   },
   {
     id: "jest-pst",
@@ -81,18 +81,28 @@ const EXAMS: ExamItem[] = [
     subjects: ["Pedagogy", "General Science", "Math", "English", "Social Studies"],
   },
   {
-    id: "css-pms",
+    id: "past-papers-bank",
     num: "07",
+    name: "Verified Past Papers Bank",
+    category: "Multi-Exam Past Papers",
+    countDisplay: "368",
+    countLabel: "Past-Paper MCQs",
+    status: "live",
+    subjects: ["FPSC", "FIA", "SPSC", "STS", "PPSC", "ECAT", "NUST", "MDCAT"],
+  },
+  {
+    id: "css-pms",
+    num: "08",
     name: "CSS & PMS Civil Services",
     category: "Civil Services",
-    countDisplay: "51",
-    countLabel: "Writing Lessons Live",
-    status: "building",
-    subjects: ["English Essay", "Precis", "Grammar", "MCQs Expanding"],
+    countDisplay: "200",
+    countLabel: "MCQs · 52 PDFs · 51 Lessons",
+    status: "live",
+    subjects: ["English Essay", "Précis & Comp.", "Compulsory MCQs", "2001–2026 PDFs"],
   },
   {
     id: "boards",
-    num: "08",
+    num: "09",
     name: "Matric & Intermediate Boards",
     category: "6 Pakistani Boards",
     countDisplay: "6",
@@ -100,22 +110,12 @@ const EXAMS: ExamItem[] = [
     status: "building",
     subjects: ["Sindh", "Punjab", "FBISE", "KPK", "Balochistan", "AJK"],
   },
-  {
-    id: "nums-nts",
-    num: "09",
-    name: "NUMS · NTS · PTS · OTS",
-    category: "University & Testing",
-    countDisplay: "Soon",
-    countLabel: "Planned Track",
-    status: "building",
-    subjects: ["Analytical Reasoning", "Sciences", "Quantitative", "English"],
-  },
 ];
 
 const FILTERS = [
   { id: "all", label: "ALL TRACKS", count: 9 },
-  { id: "live", label: "LIVE NOW", count: 6 },
-  { id: "building", label: "EXPANDING", count: 3 },
+  { id: "live", label: "LIVE NOW", count: 8 },
+  { id: "building", label: "EXPANDING", count: 1 },
 ] as const;
 
 export function ExploreExams() {
@@ -154,7 +154,7 @@ export function ExploreExams() {
                 </span>
                 <span className="h-3.5 w-[1.5px] bg-[#1B201C]/20" />
                 <span className="text-[12px] font-medium text-[#6E7570]">
-                  6 Live Banks · 3 Expanding
+                  8 Live Tracks · 1 Expanding
                 </span>
               </div>
             </DirectionalReveal>

@@ -1,9 +1,9 @@
 {
   "appVersion": "0.9.5",
   "appPath": "D:\\QOVIA v0.9.5\\QOVIA",
-  "lastSyncedAt": "2026-12-04T03:15:23.325Z",
+  "lastSyncedAt": "2026-12-18T00:05:12.462Z",
   "stats": {
-    "totalMcqs": 3842,
+    "totalMcqs": 5438,
     "examCategories": 28,
     "examTracks": 9,
     "writingTopics": 10,
@@ -22,6 +22,11 @@
       "count": 808
     },
     {
+      "file": "one_paper_phase02.json",
+      "title": "QOVIA One-Paper Recruitment Bank — Phase 02",
+      "count": 474
+    },
+    {
       "file": "jst_science_sindh.json",
       "title": "QOVIA Sindh JST Science (Junior Science Teacher) Question Bank",
       "count": 436
@@ -37,6 +42,26 @@
       "count": 419
     },
     {
+      "file": "past_papers_verified.json",
+      "title": "QOVIA Verified Past Papers Bank (FPSC, FIA, SPSC, STS, PPSC, ECAT, NUST, ECP, MDCAT)",
+      "count": 368
+    },
+    {
+      "file": "nums_entry_test.json",
+      "title": "NUMS MDCAT 2026 Dedicated Question Bank (Paper-I & Paper-II)",
+      "count": 330
+    },
+    {
+      "file": "fast_nu_test.json",
+      "title": "FAST-NUCES BS Computing & Engineering Practice Question Bank",
+      "count": 300
+    },
+    {
+      "file": "giki_entry_test.json",
+      "title": "GIKI Engineering & Computing Syllabus-Aligned Practice Question Bank",
+      "count": 240
+    },
+    {
       "file": "jest_sindh.json",
       "title": "QOVIA Sindh JEST (Junior Elementary School Teacher) Question Bank",
       "count": 216
@@ -47,14 +72,14 @@
       "count": 199
     },
     {
-      "file": "past_papers_verified.json",
-      "title": "QOVIA Verified Past Papers Bank (FPSC, FIA, SPSC, STS, PPSC, ECAT, NUST, ECP, MDCAT)",
-      "count": 173
+      "file": "css_compulsory_mcqs.json",
+      "title": "css_compulsory_mcqs",
+      "count": 100
     },
     {
-      "file": "one_paper_phase02.json",
-      "title": "QOVIA One-Paper Recruitment Bank — Phase 02",
-      "count": 143
+      "file": "css_english_precis.json",
+      "title": "QOVIA CSS English (Précis & Composition) Verified Practice Bank",
+      "count": 100
     },
     {
       "file": "chemistry_class10_stb_ch03.json",
